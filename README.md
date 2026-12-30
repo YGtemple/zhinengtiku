@@ -1,41 +1,25 @@
-<div align="right">
+# 智能题库平台架构设计
 
-**[English](README.md)** · [简体中文](README.zh-CN.md)
+我把智能题库平台的产品定位和技术设计集中在这个仓库，希望先把模块关系、接口边界和交付要求说明白，再推进具体实现。
 
-</div>
+## 从这里开始
 
-# zhinengtiku
+| 文件或目录 | 内容 |
+| --- | --- |
+| [index.html](index.html) | 文档导航首页 |
+| [00-战略定位与产品方向.html](00-%E6%88%98%E7%95%A5%E5%AE%9A%E4%BD%8D%E4%B8%8E%E4%BA%A7%E5%93%81%E6%96%B9%E5%90%91.html) | 产品定位与方向 |
+| [01-总体架构概览.html](01-%E6%80%BB%E4%BD%93%E6%9E%B6%E6%9E%84%E6%A6%82%E8%A7%88.html) | 系统架构 |
+| [02-API接口设计.html](02-API%E6%8E%A5%E5%8F%A3%E8%AE%BE%E8%AE%A1.html) | API 设计 |
+| [03-数据库设计.html](03-%E6%95%B0%E6%8D%AE%E5%BA%93%E8%AE%BE%E8%AE%A1.html) | 数据库设计 |
+| [04-AI服务设计.html](04-AI%E6%9C%8D%E5%8A%A1%E8%AE%BE%E8%AE%A1.html) | AI 服务设计 |
+| [05-安全与合规设计.html](05-%E5%AE%89%E5%85%A8%E4%B8%8E%E5%90%88%E8%A7%84%E8%AE%BE%E8%AE%A1.html) | 安全与合规设计 |
+| [06-运维与部署文档.docx](06-%E8%BF%90%E7%BB%B4%E4%B8%8E%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3.docx) | 运维与部署文档 |
+| [roundtable-review.html](roundtable-review.html) | 架构评审材料 |
 
-Architecture documentation for a quiz platform — strategy, system design, API, database, AI service, security and operations.
+## 使用方法
 
-<sub>HTML + docx · six documents, each in two formats</sub>
+把仓库下载到本地后，用浏览器打开 index.html。HTML 适合浏览与跳转，DOCX 便于审阅、批注和提交；需要了解设计取舍时，可结合评审材料阅读。
 
----
+## 当前状态
 
-## What this is
-
-A complete architecture document set for a student quiz platform, written before implementation. Six areas, each produced as both an HTML page (for reading) and a docx (for handing in).
-
-| Document | Covers |
-|---|---|
-| 00 战略定位与产品方向 | positioning and product direction |
-| 01 总体架构概览 / 架构设计 | system architecture |
-| 02 API 接口设计 | API surface |
-| 03 数据库设计 | data model |
-| 04 AI 服务设计 | the AI service layer |
-| 05 安全与合规设计 | security and compliance |
-| 06 运维与部署 | operations and deployment |
-
-There is also a roundtable review document — a critique of the architecture by several reviewers, kept alongside the design it criticises.
-
-## Why two formats
-
-The HTML version is what you read: tables, diagrams and cross-references work better on a screen. The docx version is what gets submitted. Keeping both means neither audience is served badly.
-
-## Note
-
-This is design documentation, not a running system. Where it describes behaviour, it describes intended behaviour.
-
-## License
-
-MIT
+这是设计文档仓库。文中描述的功能、接口和部署方式是预期方案，仓库尚未提供可直接运行的题库应用。
